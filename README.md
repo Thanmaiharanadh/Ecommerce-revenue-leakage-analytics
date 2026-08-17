@@ -17,3 +17,4 @@ An enterprise-grade analytical dashboard engineered to track transactional healt
 
 ## Author
 - Shaik Abdulmajid
+- Thanmai Haranadh
